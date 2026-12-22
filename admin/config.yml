@@ -27,8 +27,8 @@ public_folder: "/img/dishes"
 locale: uk
 
 # Site name shown in the CMS sidebar
-site_url: https://artem14883.github.io/Whirle/
-display_url: https://artem14883.github.io/Whirle/
+site_url: https://artem-ripa.github.io/Whirle/
+display_url: https://artem-ripa.github.io/Whirle/
 
 collections:
   # ─── Settings: brand, social, locations ───────────────────────────

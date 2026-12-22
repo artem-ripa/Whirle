@@ -75,7 +75,7 @@ GitHub-репо. Сайт продовжує жити на GitHub Pages, а Netl
 Кроки:
 
 1. Зайти на **https://app.netlify.com/** → Sign up з GitHub-акаунтом
-2. **Add new site → Import an existing project** → вибрати `artem14883/Whirle`
+2. **Add new site → Import an existing project** → вибрати `artem-ripa/Whirle`
 3. Build settings: лишити порожні, Publish directory: `.`, натиснути **Deploy site**
 4. Після деплою: **Site settings → Identity → Enable Identity**
 5. У розділі Identity → **Registration preferences** → обрати **Invite only**
@@ -91,7 +91,7 @@ GitHub-репо. Сайт продовжує жити на GitHub Pages, а Netl
 ## Якщо щось зламалось
 
 - Натиснули «Зберегти» але змін не видно → перевірити вкладку Actions у GitHub:
-  https://github.com/artem14883/Whirle/actions
+  https://github.com/artem-ripa/Whirle/actions
 - Картинка завантажилась але не показується → файл має лежати в `img/dishes/`,
   адреса має починатися з `/img/dishes/`
 - Адмін не пускає → перевірити, чи Identity і Git Gateway увімкнено
